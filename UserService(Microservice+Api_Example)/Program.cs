@@ -5,9 +5,9 @@ var app = builder.Build();
 var users = new List<User>
 {
     new User(1, "Alice", "alice@example.com"),
-    new User(2, "Bob", "bob@example.com")
-    new User(3, "Mary", "mary@example.com")
-    new User(4, "Peter", "peter@example.com")
+    new User(2, "Bob", "bob@example.com"),
+    new User(3, "Mary", "mary@example.com"),
+    new User(4, "Peter", "peter@example.com"),
     new User(5, "Tim", "tim@example.com")
 };
 
